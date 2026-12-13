@@ -14,12 +14,11 @@ The map illustrates variations in soil acidity and alkalinity across the study a
 
 ### Data Sources
 
-- **Soil data provider:** SoilGrids
-- **Dataset:** Soil pH
+- **Soil data provider:** SoilGrids https://isric.org/explore
+- **Dataset:** Soil pH https://data.isric.org/srv/eng/catalog.search#/search?query_string=%7B%22keywordType-theme.default%22:%20%7B%22pH%22:%20true%7D%7D
 - **Spatial resolution:** 250 m
 - **Study area:** Oyo State, Nigeria
 
-*The exact SoilGrids pH depth interval and layer identifier should be documented alongside the downloaded dataset.*
 
 ### Software and Tools
 
