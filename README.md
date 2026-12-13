@@ -54,10 +54,10 @@ The pH observation-point legend further distinguishes:
 - Strongly alkaline
 
 ### Final Map
+<img width="1123" height="794" alt="DIGITAL SOIL MAP OYO STATE  FINAL" src="https://github.com/user-attachments/assets/07daf19e-4949-4e7e-b41d-afe62583fe8d" />
 
-![Digital Soil pH Map of Oyo State](maps/IMG_20261213_120051.jpg)
 
-*Figure 2. Digital soil pH map of Oyo State showing mapped acidity and alkalinity zones and soil pH observation points.*
+*Figure 1. Digital soil pH map of Oyo State showing mapped acidity and alkalinity zones and soil pH observation points.*
 
 ### Project Significance
 
