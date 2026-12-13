@@ -1,4 +1,11 @@
-# Digital Soil pH Mapping of Oyo state Nigeria
+# Digital Soil pH Mapping of Oyo state Nigeria.
+
+## PROJECT INFORMATION
+
+**Project Category:** Personal Geospatial Project  
+**Institution:** LAUTECH, Ogbomoso, Nigeria  
+**Author:** Adeyemo Toheeb Omotoyosi
+
 ### Project Overview
 
 This project focused on representing the spatial distribution of soil pH across Oyo State, Nigeria, using gridded soil information obtained from SoilGrids.
